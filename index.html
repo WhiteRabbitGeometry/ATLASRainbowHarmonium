@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0b0f">
+  <title>Rainbow Harmonium — MLD/PMS Player</title>
+  <meta name="description" content="Standalone player for Mutable Lattice Data (.mld) and Persistent Merc Songbook (.pms) files.">
+  <link rel="stylesheet" href="styles.css?v=0.1.0">
+</head>
+<body>
+<header>
+  <div class="eyebrow">RAINBOW HARMONIUM</div>
+  <h1>MLD / PMS Player</h1>
+  <p class="subtitle">Portable playback for relational musical objects.</p>
+</header>
+
+<main>
+  <section class="controls">
+    <label class="file-button">Open .mld / .pms
+      <input id="file" type="file" accept=".mld,.pms,application/json">
+    </label>
+    <button id="play" disabled>Play</button>
+    <button id="stop" disabled>Stop</button>
+    <button id="wav" disabled>Export WAV</button>
+  </section>
+
+  <section class="status">
+    <strong id="title">No file loaded</strong>
+    <div id="meta">Open a local MLD or PMS file. Nothing is uploaded.</div>
+  </section>
+
+  <section class="events">
+    <h2>Event Stream</h2>
+    <div id="eventList">—</div>
+  </section>
+
+  <section class="about">
+    <p><strong>MLD</strong> = Mutable Lattice Data. <strong>PMS</strong> = Persistent Merc Songbook.</p>
+    <p>WAV is an audio rendering only. The MLD/PMS file remains the reconstructible relational source.</p>
+  </section>
+</main>
+
+<footer>
+  <span>Rainbow Harmonium Player v0.1</span>
+  <span>Memetic Rabbit Productions / WhiteRabbitGeometry</span>
+</footer>
+
+<script src="app.js?v=0.1.0"></script>
+</body>
+</html>

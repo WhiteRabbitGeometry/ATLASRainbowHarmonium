@@ -1,0 +1,11 @@
+Copyright © 2026 Benjamin Jason Ortlip / Memetic Rabbit Productions / WhiteRabbitGeometry
+
+ALL RIGHTS RESERVED.
+
+This source code is made publicly viewable for transparency, inspection, and use through the published application.
+
+No permission is granted to copy, redistribute, sublicense, sell, republish, or distribute modified versions of this software or substantial portions of it without prior written permission from the copyright holder.
+
+Use of the hosted application and creation/playback of user-generated MLD/PMS files does not transfer ownership of this software.
+
+This notice does not restrict rights that may exist independently under applicable law.

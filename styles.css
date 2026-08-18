@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+:root{--bg:#0b0b0f;--panel:#15151c;--line:#343440;--text:#eeeeea;--muted:#a9a9b5;--accent:#d7b45c}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:980px;margin-inline:auto;padding:24px}
+header{margin-bottom:20px}.eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--accent)}h1{margin:.25rem 0}.subtitle{color:var(--muted);margin-top:0}
+.controls,.status,.events,.about{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px;margin:14px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap}.controls button,.file-button{background:#1c1c25;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:.62rem .82rem;cursor:pointer}.controls button:disabled{opacity:.35;cursor:not-allowed}.file-button input{display:none}
+.status #meta{color:var(--muted);margin-top:.4rem}.events #eventList{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);line-height:1.8;word-break:break-word}
+.about{color:var(--muted)}footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.76rem;padding:10px 2px}
